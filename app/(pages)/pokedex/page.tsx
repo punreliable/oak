@@ -15,11 +15,23 @@ const KantoPokedex = () => {
 			<section className='nesContainer nes-container'>
 				<div className='row'>
 					<div className='col-md-12'>
-						<h1 className='text-center'>Kanto Pokedex</h1>
+						<h1 className='page-title'>Kanto Pokedex</h1>
 					</div>
 				</div>
 				<div className='row'>
-					<>
+					<div
+						className='contributors'
+						style={{
+							display: 'flex',
+							flexDirection: 'row',
+							flexWrap: 'wrap',
+							justifyContent: 'center',
+							alignItems: 'center',
+							width: 'auto',
+							height: 'auto',
+							float: 'left',
+						}}
+					>
 						<PokedexRowOne />
 						<PokedexRowTwo />
 						<PokedexRowThree />
@@ -27,7 +39,7 @@ const KantoPokedex = () => {
 						<PokedexRowFive />
 						<PokedexRowSix />
 						<PokedexRowSeven />
-					</>
+					</div>
 				</div>
 			</section>
 		</div>

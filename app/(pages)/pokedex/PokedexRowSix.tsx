@@ -17,8 +17,18 @@ export function PokedexRowSix() {
 		},
 	});
 
-	if (isLoading) return <p>Loading...</p>;
-	if (isError) return <p>Something went wrong!</p>;
+	if (isLoading)
+		return (
+			<div style={{ width: '100%' }}>
+				<p>Loading...</p>
+			</div>
+		);
+	if (isError)
+		return (
+			<div style={{ width: '100%' }}>
+				<p>Something went wrong!</p>
+			</div>
+		);
 
 	const rowData = data.results.map((pokemon: any) => {
 		const { url } = pokemon;
@@ -26,19 +36,7 @@ export function PokedexRowSix() {
 		const imageUrl = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`;
 
 		return (
-			<div
-				style={{
-					display: 'flex',
-					flexDirection: 'row',
-					flexWrap: 'wrap',
-					justifyContent: 'center',
-					alignItems: 'center',
-					width: 'auto',
-					height: 'auto',
-					float: 'left',
-				}}
-				key={pokemon.name}
-			>
+			<div key={pokemon.name}>
 				<div className='nes-container is-rounded with-title'>
 					<Link
 						href={`/dream-world/${pokemon.name}`}
@@ -70,7 +68,7 @@ export function PokedexRowSix() {
 		);
 	});
 
-	return <div className='contributors'>{rowData}</div>;
+	return <>{rowData}</>;
 }
 
 export default PokedexRowSix;
