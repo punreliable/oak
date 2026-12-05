@@ -5,7 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
-## [Unreleased] - 2026-10-18
+## [Unreleased] - 2026-12-05
+
+## [2.9.11] - 2026-12-05
+
+### Changed
+
+- Updated Pokedex Layout to better center with improved flexbox settings.
 
 ## [2.9.10] - 2026-10-18
 
@@ -882,6 +888,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Oak fetches Ditto Data from API
 
 [unreleased]: https://github.com/punreliable/oak/compare/v2.9.10...HEAD
+[2.9.11]: https://github.com/punreliable/oak/compare/v2.9.11...v2.9.10
 [2.9.10]: https://github.com/punreliable/oak/compare/v2.9.10...v2.9.9
 [2.9.9]: https://github.com/punreliable/oak/compare/v2.9.9...v2.9.8
 [2.9.8]: https://github.com/punreliable/oak/compare/v2.9.8...v2.9.7
